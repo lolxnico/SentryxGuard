@@ -1,6 +1,6 @@
-# 🛡️ KinGuard
+# 🛡️ SentryxGuard
 
-**KinGuard** is an all-in-one browser extension designed to bridge the gap between active cybersecurity and family online safety. Built to run smoothly in the background, KinGuard protects users—especially kids and families—from malicious websites, phishing attempts, and inappropriate content without slowing down the browser.
+**SentryxGuard** is an all-in-one browser extension designed to bridge the gap between active cybersecurity and family online safety. Built to run smoothly in the background, KinGuard protects users—especially kids and families—from malicious websites, phishing attempts, and inappropriate content without slowing down the browser.
 
 ## 🚀 Core & Planned Features
 - [x] **Real-Time Threat & Malware Blocking:** Intercepts known malicious domains, phishing links, and unsafe downloads before they load.
@@ -10,6 +10,6 @@
 - [ ] **Local-First Privacy Dashboard:** *(Coming Soon)* Zero cloud tracking—all rules and logs stay locally on your machine.
 
 ## 🛠️ Status
-KinGuard is currently in active development with new security modules and parental control tools being added regularly. Contributions, bug reports, and feature ideas are welcome!
+SentryxGuard is currently in active development with new security modules and parental control tools being added regularly. Contributions, bug reports, and feature ideas are welcome!
 
-KinGuard standalone client is under development, for now to simplify development we've opted to build your trust with a simple browser extension! Stay Safe.
+SentryxGuard standalone client is under development, for now to simplify development we've opted to build your trust with a simple browser extension! Stay Safe.
